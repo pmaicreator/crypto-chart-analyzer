@@ -1,0 +1,12 @@
+# Ignore Python virtual environments and cache
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+
+# Ignore local Streamlit configuration and secrets
+.streamlit/config.toml
+.streamlit/secrets.toml
+
+# Ignore environment variables file
+.env
